@@ -1107,9 +1107,8 @@ h2 {
   color: #f9f4e6;
   text-align: center;
   background:
-    radial-gradient(ellipse 55% 45% at 24% 16%, rgb(150 164 98 / 40%) 0%, transparent 72%),
-    radial-gradient(ellipse 55% 60% at 82% 84%, rgb(46 55 30 / 70%) 0%, transparent 74%),
-    radial-gradient(ellipse 70% 60% at 50% 50%, #4c5534 0%, #3b4428 58%, #2b331d 100%);
+    linear-gradient(180deg, rgb(20 26 18 / 36%) 0%, rgb(20 26 18 / 12%) 40%, rgb(20 26 18 / 34%) 100%),
+    url("assets/mas-can-ferrer.jpg") center 52% / cover no-repeat;
   box-shadow: 0 30px 80px rgb(22 26 14 / 45%);
   cursor: pointer;
   appearance: none;
@@ -1123,19 +1122,6 @@ h2 {
   outline-offset: -12px;
 }
 
-/* Fine paper grain */
-.cover-intro::before {
-  content: "";
-  position: absolute;
-  inset: -8%;
-  z-index: 3;
-  pointer-events: none;
-  opacity: 0.3;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23g)' opacity='.55'/%3E%3C/svg%3E");
-  background-size: 180px 180px;
-}
-
 /* Vignette */
 .cover-intro::after {
   content: "";
@@ -1144,46 +1130,6 @@ h2 {
   z-index: 1;
   pointer-events: none;
   background: radial-gradient(ellipse 88% 78% at 50% 42%, transparent 46%, rgb(22 27 15 / 58%) 100%);
-}
-
-/* Slow warm light drift */
-.cover-glow {
-  position: absolute;
-  inset: -20%;
-  z-index: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 30% 25%, rgb(240 230 176 / 16%) 0%, transparent 38%),
-    radial-gradient(circle at 75% 70%, rgb(146 162 96 / 16%) 0%, transparent 40%);
-  animation: cover-drift 24s ease-in-out infinite alternate;
-}
-
-@keyframes cover-drift {
-  from {
-    transform: translate3d(-2%, -1%, 0) scale(1);
-  }
-  to {
-    transform: translate3d(2%, 2%, 0) scale(1.06);
-  }
-}
-
-/* Concentric rings behind the type */
-.cover-halo {
-  position: absolute;
-  z-index: 0;
-  width: min(86vmin, 700px);
-  aspect-ratio: 1;
-  border: 1px solid rgb(240 231 196 / 14%);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.cover-halo::before {
-  content: "";
-  position: absolute;
-  inset: 9%;
-  border: 1px solid rgb(240 231 196 / 9%);
-  border-radius: 50%;
 }
 
 /* Thin printed frame */
@@ -1242,6 +1188,17 @@ h2 {
   transition: color 400ms ease;
 }
 
+.cover-place {
+  display: block;
+  margin-top: clamp(18px, 3vh, 28px);
+  color: #f2e7cb;
+  font-size: clamp(0.78rem, 1.3vw, 1.05rem);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-shadow: 0 2px 18px rgb(24 28 16 / 48%);
+  text-transform: uppercase;
+}
+
 .cover-amp {
   display: inline-block;
   margin-inline: 0.04em;
@@ -1256,19 +1213,16 @@ h2 {
   color: #fffdf4;
 }
 
-.cover-intro:hover .cover-halo,
-.cover-intro:focus-visible .cover-halo {
-  border-color: rgb(240 231 196 / 20%);
-}
-
 /* Entrance of the cover type */
 .cover-eyebrow,
-.cover-names {
+.cover-names,
+.cover-place {
   opacity: 0;
   animation: cover-rise 1100ms cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
 }
 
 .cover-names { animation-delay: 140ms; }
+.cover-place { animation-delay: 280ms; }
 
 @keyframes cover-rise {
   from {
@@ -1314,10 +1268,6 @@ main:focus {
     inset: 14px;
   }
 
-  .cover-halo {
-    width: 112vmin;
-  }
-
   .cover-names {
     font-size: clamp(2.55rem, 12.6vw, 4.2rem);
   }
@@ -1328,9 +1278,6 @@ main:focus {
     margin-bottom: 14px;
   }
 
-  .cover-halo {
-    width: 120vmin;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1338,12 +1285,9 @@ main:focus {
     transition-duration: 0.01ms !important;
   }
 
-  .cover-glow {
-    animation: none;
-  }
-
   .cover-eyebrow,
-  .cover-names {
+  .cover-names,
+  .cover-place {
     opacity: 1 !important;
     animation: none !important;
     transform: none !important;
