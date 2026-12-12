@@ -575,10 +575,7 @@ h2 {
 
 /* Event */
 .event {
-  background:
-    radial-gradient(ellipse 40% 35% at 8% 10%, rgb(184 196 140 / 35%) 0%, transparent 70%),
-    radial-gradient(ellipse 42% 40% at 92% 90%, rgb(208 196 150 / 30%) 0%, transparent 72%),
-    #f2efe2;
+  background: #f4f6f8;
 }
 
 .section-heading {
@@ -739,7 +736,6 @@ h2 {
   width: min(100%, 820px);
   margin: 88px auto 0;
   padding: 48px 24px;
-  background: #f4f6f8;
 }
 
 .schedule-heading {
