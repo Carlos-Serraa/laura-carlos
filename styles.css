@@ -575,7 +575,7 @@ h2 {
 
 /* Event */
 .event {
-  background: #f4f6f8;
+  background: #f2efe2;
 }
 
 .section-heading {
@@ -778,23 +778,26 @@ h2 {
   width: min(100%, 225px);
   height: auto;
   margin-bottom: 8px;
-  mix-blend-mode: multiply;
 }
 
 .schedule-item-reception .schedule-item-art {
-  width: min(100%, 300px);
+  width: min(100%, 380px);
+}
+
+.schedule-item:nth-child(2) .schedule-item-art {
+  width: min(100%, 420px);
 }
 
 .schedule-item:nth-child(3) .schedule-item-art {
-  width: min(100%, 250px);
+  width: min(100%, 340px);
 }
 
 .schedule-item:nth-child(4) .schedule-item-art {
-  width: min(100%, 310px);
+  width: min(100%, 520px);
 }
 
 .schedule-item:nth-child(5) .schedule-item-art {
-  width: min(100%, 200px);
+  width: min(100%, 360px);
 }
 
 .schedule-item-copy {
