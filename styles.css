@@ -754,15 +754,72 @@ h2 {
   color: var(--ink);
 }
 
-.schedule-illustration {
-  width: min(100%, 254px);
+.schedule-list {
+  width: min(100%, 620px);
   margin: 0 auto;
+  padding: 0;
+  list-style: none;
 }
 
-.schedule-illustration img {
-  width: 100%;
+.schedule-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.schedule-item:last-child {
+  margin-bottom: 0;
+}
+
+.schedule-item-art {
+  display: block;
+  width: min(100%, 225px);
   height: auto;
+  margin-bottom: 8px;
   mix-blend-mode: multiply;
+}
+
+.schedule-item-reception .schedule-item-art {
+  width: min(100%, 300px);
+}
+
+.schedule-item:nth-child(3) .schedule-item-art {
+  width: min(100%, 250px);
+}
+
+.schedule-item:nth-child(4) .schedule-item-art {
+  width: min(100%, 310px);
+}
+
+.schedule-item:nth-child(5) .schedule-item-art {
+  width: min(100%, 200px);
+}
+
+.schedule-item-copy {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+}
+
+.schedule-name {
+  margin: 0;
+  color: #6e5a4e;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: clamp(1.9rem, 3.2vw, 2.45rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.schedule-time {
+  color: #6e5a4e;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 
@@ -922,6 +979,10 @@ h2 {
 
   .schedule-heading {
     margin-bottom: 52px;
+  }
+
+  .schedule-item {
+    margin-bottom: 40px;
   }
 
 }
