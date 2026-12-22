@@ -282,6 +282,7 @@ h2 {
 }
 
 .hero-content {
+  mix-blend-mode: multiply;
   width: min(100% - 40px, 920px);
   margin-inline: auto;
 }
