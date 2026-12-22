@@ -755,6 +755,7 @@ h2 {
 }
 
 .schedule-list {
+  --schedule-item-gap: 48px;
   width: min(100%, 620px);
   margin: 0 auto;
   padding: 0;
@@ -762,11 +763,23 @@ h2 {
 }
 
 .schedule-item {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 48px;
+  margin-bottom: var(--schedule-item-gap);
   text-align: center;
+}
+
+.schedule-item:not(:last-child)::after {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 1px;
+  height: var(--schedule-item-gap);
+  background: rgb(110 90 78 / 32%);
+  content: "";
+  transform: translateX(-50%);
 }
 
 .schedule-item:last-child {
@@ -985,7 +998,7 @@ h2 {
   }
 
   .schedule-item {
-    margin-bottom: 40px;
+    --schedule-item-gap: 40px;
   }
 
 }
