@@ -13,7 +13,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=watercolor-timeline-lines" />
+  <link rel="stylesheet" href="styles.css?v=invitation-layout-2" />
 </head>
 
 <body>
@@ -45,66 +45,61 @@
     </style>
   </noscript>
 
-  <header class="hero" id="inici">
-    <nav class="navigation" aria-label="Navegació principal">
-      <a class="wordmark" href="#inici" aria-label="L &amp; C, inici">
-        L <span aria-hidden="true">&amp;</span> C
-      </a>
-    </nav>
-
-    <div class="hero-content reveal">
-      <p class="eyebrow">El nostre casament</p>
-      <p class="hero-ornament" aria-hidden="true">
-        <span></span>
-        <span class="ornament-diamond"></span>
-        <span></span>
-      </p>
-      <h1>
-        Laura
-        <span class="ampersand">&amp;</span>
-        Carlos
-      </h1>
-      <p class="hero-place">Mas Can Ferrer · Arbúcies</p>
-    </div>
-
-    <a class="scroll-cue" href="#compte-enrere" aria-label="Baixa per veure més">
-      <svg class="scroll-cue-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path d="M12 5v14m0 0 5-5m-5 5-5-5" />
-      </svg>
-    </a>
-  </header>
-
   <main id="contingut" tabindex="-1">
-    <section class="countdown-section section" id="compte-enrere" aria-labelledby="countdown-title">
-      <div class="container container-narrow reveal">
-        <p class="eyebrow">Una data per recordar</p>
-        <h2 class="countdown-date" id="countdown-title">
-          <time datetime="2027-09-18T16:30:00+02:00">18 de setembre de 2027</time>
-        </h2>
-        <p class="countdown-meta">Dissabte, a les 16:30 h · Mas Can Ferrer, Arbúcies</p>
-
-        <div class="countdown" role="group" aria-label="Compte enrere per al casament">
-          <div class="countdown-unit">
-            <span class="countdown-value" data-countdown="days">—</span>
-            <span class="countdown-label">dies</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-value" data-countdown="hours">—</span>
-            <span class="countdown-label">hores</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-value" data-countdown="minutes">—</span>
-            <span class="countdown-label">minuts</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-value" data-countdown="seconds">—</span>
-            <span class="countdown-label">segons</span>
-          </div>
-        </div>
-
-        <p class="countdown-message" id="countdown-message" role="status"></p>
+    <header class="hero" id="inici">
+      <div class="hero-content reveal">
+        <p class="eyebrow">El nostre casament</p>
+        <p class="hero-ornament" aria-hidden="true">
+          <span></span>
+          <span class="ornament-diamond"></span>
+          <span></span>
+        </p>
+        <h1>
+          Laura
+          <span class="ampersand">&amp;</span>
+          Carlos
+        </h1>
+        <p class="hero-place">Mas Can Ferrer · Arbúcies</p>
+        <img class="hero-illustration" src="assets/schedule-ceremony.png" alt="" width="860" height="430" />
       </div>
-    </section>
+
+      <section class="countdown-section" id="compte-enrere" aria-labelledby="countdown-title">
+        <div class="container container-narrow reveal">
+          <p class="eyebrow">Una data per recordar</p>
+          <h2 class="countdown-date" id="countdown-title">
+            <time datetime="2027-09-18T16:30:00+02:00">18 de setembre de 2027</time>
+          </h2>
+          <p class="countdown-meta">Dissabte, a les 16:30 h · Mas Can Ferrer, Arbúcies</p>
+
+          <div class="countdown" role="group" aria-label="Compte enrere per al casament">
+            <div class="countdown-unit">
+              <span class="countdown-value" data-countdown="days">—</span>
+              <span class="countdown-label">dies</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-value" data-countdown="hours">—</span>
+              <span class="countdown-label">hores</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-value" data-countdown="minutes">—</span>
+              <span class="countdown-label">minuts</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-value" data-countdown="seconds">—</span>
+              <span class="countdown-label">segons</span>
+            </div>
+          </div>
+
+          <p class="countdown-message" id="countdown-message" role="status"></p>
+        </div>
+      </section>
+
+      <a class="scroll-cue" href="#benvinguda" aria-label="Baixa per veure més">
+        <svg class="scroll-cue-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 5v14m0 0 5-5m-5 5-5-5" />
+        </svg>
+      </a>
+    </header>
 
     <section class="intro section" id="benvinguda" aria-labelledby="intro-title">
       <div class="container container-narrow reveal">
@@ -175,7 +170,7 @@
         <div class="schedule" id="pla-del-dia">
           <div class="schedule-heading reveal">
             <p class="eyebrow">El pla del dia</p>
-            <h3>Un dia per gaudir-lo<br />sense mirar el rellotge</h3>
+            <h3>Un dia per gaudir-lo <br />sense mirar el rellotge</h3>
           </div>
 
           <ol class="schedule-list" aria-label="Horari de la celebració">
@@ -318,7 +313,6 @@
       // Keep the hidden page out of the tab order while the cover is on
       const pageRegions = [
         document.querySelector('.skip-link'),
-        document.querySelector('.hero'),
         document.getElementById('contingut'),
         document.querySelector('.footer'),
       ].filter(Boolean);
