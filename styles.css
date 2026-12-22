@@ -330,7 +330,7 @@ h2 {
 }
 
 .hero-illustration {
-  width: min(78vw, 42svh, 420px);
+  width: min(76vw, clamp(176px, 75svh - 248px, 372px));
   height: auto;
   margin: 12px auto;
 }
@@ -922,7 +922,7 @@ h2 {
   }
 }
 
-@media (max-height: 640px) {
+@media (max-height: 790px) {
   .hero .eyebrow,
   .hero-ornament,
   .hero h1 {
