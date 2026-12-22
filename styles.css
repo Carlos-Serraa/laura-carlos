@@ -1038,7 +1038,7 @@ h2 {
   font: inherit;
   color: var(--ink);
   text-align: center;
-  background: #faf8f0 url("assets/cover-illustration.png") center center / cover no-repeat;
+  background: #faf8f0 url("assets/cover-illustration.png?v=high-res") center center / cover no-repeat;
   box-shadow: 0 30px 80px rgb(22 26 14 / 14%);
   cursor: pointer;
   appearance: none;
