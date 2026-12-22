@@ -8,12 +8,13 @@
     content="La Laura i en Carlos celebren el seu casament el 18 de setembre de 2027 a Mas Can Ferrer, Arbúcies. Aquí trobaràs tota la informació de la celebració." />
   <meta name="theme-color" content="#4a5330" />
   <title>Laura &amp; Carlos — El nostre casament</title>
+  <script>document.documentElement.classList.add('cover-locked');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=retrat-3" />
+  <link rel="stylesheet" href="styles.css?v=cover-scroll-1" />
 </head>
 
 <body>
@@ -378,6 +379,7 @@
         window.setTimeout(() => {
           body.classList.remove('cover-opening');
           intro.hidden = true;
+          root.classList.remove('cover-locked');
           window.scrollTo(0, 0);
           pageRegions.forEach((region) => {
             region.inert = false;

@@ -960,6 +960,21 @@ h2 {
 
 
 /* Editorial cover intro */
+html.cover-locked,
+html.cover-locked body {
+  height: 100%;
+  overflow: hidden;
+  overflow: clip;
+  overscroll-behavior: none;
+}
+
+/* Reserve space behind the cover for the scrollbar that returns on entry. */
+html.cover-locked body.cover-opening {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+  scrollbar-width: inherit;
+}
+
 .cover-intro {
   position: fixed;
   inset: 0;
@@ -981,6 +996,7 @@ h2 {
   box-shadow: 0 30px 80px rgb(22 26 14 / 14%);
   cursor: pointer;
   appearance: none;
+  touch-action: pinch-zoom;
   -webkit-tap-highlight-color: transparent;
   transition: transform 1150ms cubic-bezier(0.72, 0, 0.16, 1);
   will-change: transform;
